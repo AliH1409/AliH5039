@@ -1,0 +1,132 @@
+{
+  "Dataset1_Consolidated_Analysis.ipynb": {
+    "cells": 25,
+    "code_cells": 12,
+    "private_notebook_paths": [],
+    "full_training_executed": false
+  },
+  "Dataset2_Consolidated_Analysis.ipynb": {
+    "cells": 45,
+    "code_cells": 22,
+    "private_notebook_paths": [],
+    "full_training_executed": false
+  },
+  "Dataset2_Preparation.ipynb": {
+    "cells": 6,
+    "code_cells": 4,
+    "private_notebook_paths": [],
+    "full_training_executed": false
+  },
+  "preparation_execution": {
+    "original_records": 3319,
+    "expanded_intervals": 3720,
+    "matched_all_15_saved_distribution_rows": true,
+    "checks": [
+      {
+        "machine": "LA",
+        "split": "train",
+        "runs": 230,
+        "observations": 1141,
+        "matched_saved_table": true
+      },
+      {
+        "machine": "LA",
+        "split": "validation",
+        "runs": 77,
+        "observations": 310,
+        "matched_saved_table": true
+      },
+      {
+        "machine": "LA",
+        "split": "adaptive",
+        "runs": 308,
+        "observations": 1715,
+        "matched_saved_table": true
+      },
+      {
+        "machine": "BM",
+        "split": "train",
+        "runs": 229,
+        "observations": 1561,
+        "matched_saved_table": true
+      },
+      {
+        "machine": "BM",
+        "split": "validation",
+        "runs": 77,
+        "observations": 479,
+        "matched_saved_table": true
+      },
+      {
+        "machine": "BM",
+        "split": "adaptive",
+        "runs": 306,
+        "observations": 1129,
+        "matched_saved_table": true
+      },
+      {
+        "machine": "WR",
+        "split": "train",
+        "runs": 83,
+        "observations": 1260,
+        "matched_saved_table": true
+      },
+      {
+        "machine": "WR",
+        "split": "validation",
+        "runs": 28,
+        "observations": 544,
+        "matched_saved_table": true
+      },
+      {
+        "machine": "WR",
+        "split": "adaptive",
+        "runs": 111,
+        "observations": 1340,
+        "matched_saved_table": true
+      },
+      {
+        "machine": "FI",
+        "split": "train",
+        "runs": 60,
+        "observations": 1951,
+        "matched_saved_table": true
+      },
+      {
+        "machine": "FI",
+        "split": "validation",
+        "runs": 21,
+        "observations": 151,
+        "matched_saved_table": true
+      },
+      {
+        "machine": "FI",
+        "split": "adaptive",
+        "runs": 82,
+        "observations": 1068,
+        "matched_saved_table": true
+      },
+      {
+        "machine": "PA",
+        "split": "train",
+        "runs": 38,
+        "observations": 1235,
+        "matched_saved_table": true
+      },
+      {
+        "machine": "PA",
+        "split": "validation",
+        "runs": 13,
+        "observations": 35,
+        "matched_saved_table": true
+      },
+      {
+        "machine": "PA",
+        "split": "adaptive",
+        "runs": 52,
+        "observations": 1637,
+        "matched_saved_table": true
+      }
+    ]
+  }
+}
